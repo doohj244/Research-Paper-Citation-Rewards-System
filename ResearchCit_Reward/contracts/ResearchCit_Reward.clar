@@ -428,7 +428,6 @@
         false
     )
 )
-
 ;; Claim accumulated rewards (for future implementation with escrow)
 (define-public (claim-rewards)
     (let (
