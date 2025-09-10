@@ -183,7 +183,6 @@
         (ok paper-id)
     )
 )
-
 ;; Submit paper review for verification
 (define-public (submit-review 
     (paper-id uint)
