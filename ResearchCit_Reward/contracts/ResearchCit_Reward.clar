@@ -67,7 +67,6 @@
         reward-distributed: bool
     }
 )
-
 ;; Paper reviews for verification
 (define-map paper-reviews
     { review-id: uint }
