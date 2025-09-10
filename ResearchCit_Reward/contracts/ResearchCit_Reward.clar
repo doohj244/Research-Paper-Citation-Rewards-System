@@ -80,7 +80,6 @@
         reward-claimed: bool
     }
 )
-
 ;; Researcher profiles
 (define-map researchers
     { researcher: principal }
