@@ -55,7 +55,6 @@
         verification-timestamp: (optional uint)
     }
 )
-
 ;; Citations tracking
 (define-map citations
     { citation-id: uint }
