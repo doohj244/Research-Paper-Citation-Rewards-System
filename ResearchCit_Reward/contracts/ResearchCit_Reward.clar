@@ -358,7 +358,6 @@
         (ok true)
     )
 )
-
 ;; Distribute reward to a single author (for use with fold)
 (define-private (distribute-single-author-reward (author principal) (acc (response { amount: uint, success: bool } uint)))
     (match acc
