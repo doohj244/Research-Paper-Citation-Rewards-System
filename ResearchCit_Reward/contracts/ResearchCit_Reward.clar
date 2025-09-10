@@ -311,7 +311,6 @@
         (ok citation-id)
     )
 )
-
 ;; Distribute citation rewards
 (define-private (distribute-citation-rewards (paper-id uint) (citation-id uint))
     (let (
