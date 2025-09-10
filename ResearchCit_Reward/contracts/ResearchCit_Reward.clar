@@ -246,7 +246,6 @@
         (ok review-id)
     )
 )
-
 ;; Cite a research paper
 (define-public (cite-paper 
     (citing-paper-id uint)
