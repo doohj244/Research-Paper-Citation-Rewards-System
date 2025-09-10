@@ -122,7 +122,6 @@
 )
 
 ;; Public Functions
-
 ;; Register as a researcher
 (define-public (register-researcher (name (string-ascii 100)) (affiliation (string-ascii 200)) (field (string-ascii 50)))
     (begin
