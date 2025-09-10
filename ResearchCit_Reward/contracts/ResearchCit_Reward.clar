@@ -508,7 +508,6 @@
 )
 
 ;; Administrative functions (contract owner only)
-
 ;; Update citation threshold
 (define-public (set-citation-threshold (new-threshold uint))
     (begin
