@@ -388,7 +388,6 @@
         )
     )
 )
-
 ;; Update researcher statistics
 (define-private (update-researcher-stats (researcher principal) (stat (string-ascii 20)) (increment uint))
     (match (map-get? researchers { researcher: researcher })
