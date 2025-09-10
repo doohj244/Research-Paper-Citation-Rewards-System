@@ -95,7 +95,6 @@
         joined-timestamp: uint
     }
 )
-
 ;; Paper-to-citation mapping for quick lookups
 (define-map paper-citations
     { paper-id: uint, citer: principal }
